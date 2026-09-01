@@ -1,7 +1,7 @@
 {
   "config": {
-    "dataset_dir": "C:\\Users\\root\\Documents\\makale-2026-03-09_code\\talent_recommendation_cf_rl_topsis_q1_2026-03-30\\prepared_datasets\\karrierewege_ict_benchmark_v1",
-    "output_path": "C:\\Users\\root\\Documents\\makale-2026-03-09_code\\talent_recommendation_cf_rl_topsis_q1_2026-03-30\\prepared_datasets\\karrierewege_ict_benchmark_v1\\results_repeated.json",
+    "dataset_dir": "<controlled-workspace>\\Documents\\makale-2026-03-09_code\\talent_recommendation_cf_rl_topsis_q1_2026-03-30\\prepared_datasets\\karrierewege_ict_benchmark_v1",
+    "output_path": "<controlled-workspace>\\Documents\\makale-2026-03-09_code\\talent_recommendation_cf_rl_topsis_q1_2026-03-30\\prepared_datasets\\karrierewege_ict_benchmark_v1\\results_repeated.json",
     "top_k": 5,
     "repeats": 10,
     "seed_start": 100,

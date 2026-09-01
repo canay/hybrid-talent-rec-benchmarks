@@ -45,7 +45,7 @@
         }
       },
       "config": {
-        "dataset_dir": "C:\\DOCS\\AKADEMIK\\GIT_clones\\hybrid-rl-chatpt_codex\\data\\prepared\\jobhop_ict_benchmark_v1",
+        "dataset_dir": "<controlled-workspace>\\GIT_clones\\hybrid-rl-chatpt_codex\\data\\prepared\\jobhop_ict_benchmark_v1",
         "output_path": "unused",
         "top_k": 5,
         "repeats": 10,
@@ -281,7 +281,7 @@
         }
       },
       "config": {
-        "dataset_dir": "C:\\DOCS\\AKADEMIK\\GIT_clones\\hybrid-rl-chatpt_codex\\data\\prepared\\karrierewege_ict_benchmark_v1",
+        "dataset_dir": "<controlled-workspace>\\GIT_clones\\hybrid-rl-chatpt_codex\\data\\prepared\\karrierewege_ict_benchmark_v1",
         "output_path": "unused",
         "top_k": 5,
         "repeats": 10,
