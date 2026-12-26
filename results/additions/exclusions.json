@@ -1,0 +1,64 @@
+{
+ "jobhop": {
+  "train": {
+   "resumes": 284251,
+   "entries": 1594827,
+   "resumes with an undated entry": 31051,
+   "entries without a code in the others": 99138,
+   "entries in the others": 1372717,
+   "resumes with fewer than two entries left": 20420,
+   "careers used": 232780
+  },
+  "val": {
+   "resumes": 35531,
+   "entries": 199587,
+   "resumes with an undated entry": 3905,
+   "entries without a code in the others": 12187,
+   "entries in the others": 171633,
+   "resumes with fewer than two entries left": 2533,
+   "careers used": 29093
+  },
+  "test": {
+   "resumes": 35533,
+   "entries": 198877,
+   "resumes with an undated entry": 3786,
+   "entries without a code in the others": 12238,
+   "entries in the others": 171981,
+   "resumes with fewer than two entries left": 2526,
+   "careers used": 29221
+  },
+  "all": {
+   "resumes": 355315,
+   "entries": 1993291,
+   "resumes with an undated entry": 38742,
+   "entries without a code in the others": 123563,
+   "entries in the others": 1716331,
+   "resumes with fewer than two entries left": 25479,
+   "careers used": 291094
+  }
+ },
+ "karrierewege": {
+  "train": {
+   "resumes": 455129,
+   "careers used": 455129
+  },
+  "val": {
+   "resumes": 56909,
+   "careers used": 56909
+  },
+  "test": {
+   "resumes": 56850,
+   "careers used": 56850
+  },
+  "all": {
+   "resumes": 568888,
+   "careers used": 568888
+  }
+ },
+ "returns": {
+  "occupation": "commercial sales representative",
+  "moves out of it that could have been returns": 2943,
+  "returns among them": 351,
+  "smoothed rate": 0.11913747826740428
+ }
+}

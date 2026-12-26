@@ -1,0 +1,44 @@
+{
+ "jobhop": {
+  "instances": 182512,
+  "HR@5": {
+   "CF": 20.049640571578855,
+   "product": 21.279148768300168,
+   "method": 21.209564302621196
+  },
+  "HR@5 in choose.json": {
+   "CF": 20.05,
+   "product": 21.279,
+   "method": 21.21
+  },
+  "steps of the list that the CF branch does not list": {
+   "method": 1.5889640133251512,
+   "product": 1.6185675462435347
+  },
+  "percent of instances with the same five": {
+   "method": 11.14447269220654,
+   "product": 11.634303497852196
+  }
+ },
+ "karrierewege": {
+  "instances": 88698,
+  "HR@5": {
+   "CF": 44.220839252294304,
+   "product": 46.04500665178471,
+   "method": 45.792464317121016
+  },
+  "HR@5 in choose.json": {
+   "CF": 44.221,
+   "product": 46.045,
+   "method": 45.792
+  },
+  "steps of the list that the CF branch does not list": {
+   "method": 1.20486369478455,
+   "product": 1.2263072448082257
+  },
+  "percent of instances with the same five": {
+   "method": 20.374754785902727,
+   "product": 19.869670116575346
+  }
+ }
+}

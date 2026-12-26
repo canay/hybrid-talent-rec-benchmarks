@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+/out/
+/logs/
+/LOCK
+/protocol.md
+/data/jobhop_v2/
+/data/karrierewege/
+/data/nlsy79/
+/data/goal/
+/data/prepared/
+/data/esco_v1.1.2/full/

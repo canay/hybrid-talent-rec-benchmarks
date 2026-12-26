@@ -1,0 +1,204 @@
+{
+ "jobhop": {
+  "names": {
+   "product_plain": "x:COUNT:cu:1.0",
+   "product_path": "x:COUNT:path:0.35",
+   "product": "x:COUNT:cs:0.75",
+   "product_three": "x:COUNT:p3:0.75",
+   "product_two": "x:COUNT:p2:0.5",
+   "method": "t:COUNT:cs:0.571:0.12:2",
+   "product_one_move": "x:COUNT:p1:0.35"
+  },
+  "v minus best path, products": {
+   "est": 0.09803921568627451,
+   "low": 0.012869067880308175,
+   "high": 0.18271318632975844,
+   "se": 0.04349497177319221,
+   "p": 0.02419392718231423,
+   "side": "two",
+   "margin": 0.0,
+   "holds": true
+  },
+  "z minus best path, products": {
+   "est": 0.2874331550802139,
+   "low": 0.17811818604604904,
+   "high": 0.3951816744270368,
+   "se": 0.05414782881718437,
+   "p": 1.1064977328607017e-07,
+   "side": "two",
+   "margin": 0.0,
+   "holds": true
+  },
+  "z minus v, products": {
+   "est": 0.1893939393939394,
+   "low": 0.10245494428468666,
+   "high": 0.27334029188916353,
+   "se": 0.04350499037045439,
+   "p": 1.3405189467085898e-05,
+   "side": "two",
+   "margin": 0.0,
+   "holds": true
+  },
+  "v minus lookahead, products": {
+   "est": 0.39438502673796794,
+   "low": 0.2992015624591826,
+   "high": 0.48774268329745757,
+   "se": 0.04795400708090461,
+   "p": 1.9644049035418107e-16,
+   "side": "two",
+   "margin": 0.0,
+   "holds": true
+  },
+  "best path minus lookahead, products": {
+   "est": 0.2963458110516934,
+   "low": 0.25212383775983344,
+   "high": 0.33984029421837386,
+   "se": 0.02250044191516425,
+   "p": 1.2945024086229729e-39,
+   "side": "two",
+   "margin": 0.0,
+   "holds": true
+  },
+  "product with v minus model": {
+   "est": -0.1465017825311943,
+   "low": -0.24248716506768372,
+   "high": -0.05431638794547558,
+   "se": 0.04787273093546729,
+   "p": 0.0022116375629804906,
+   "side": "two",
+   "margin": 0.0,
+   "holds": true
+  },
+  "product with three moves minus model": {
+   "est": -0.09246880570409982,
+   "low": -0.1838022691124301,
+   "high": -0.0016949806953279554,
+   "se": 0.0459765875994128,
+   "p": 0.04430274499972266,
+   "side": "two",
+   "margin": 0.0,
+   "holds": true
+  },
+  "product with two moves minus model": {
+   "est": -0.09413992869875223,
+   "low": -0.19864996217459993,
+   "high": 0.010587817446193165,
+   "se": 0.05276203475573825,
+   "p": 0.07438530374438976,
+   "side": "two",
+   "margin": 0.0,
+   "holds": false
+  },
+  "product with z minus model": {
+   "est": 0.0428921568627451,
+   "low": -0.030068521752894404,
+   "high": 0.1134456175350104,
+   "se": 0.036654127952340576,
+   "p": 0.2419260213724117,
+   "side": "two",
+   "margin": 0.0,
+   "holds": false
+  }
+ },
+ "karrierewege": {
+  "names": {
+   "product_plain": "x:COUNT:cu:0.75",
+   "product_path": "x:COUNT:path:0.5",
+   "product": "x:COUNT:cs:0.75",
+   "product_three": "x:COUNT:p3:0.75",
+   "product_two": "x:COUNT:p2:0.5",
+   "method": "t:COUNT:cs:0.571:0.12:2",
+   "product_one_move": "x:COUNT:p1:0.5"
+  },
+  "v minus best path, products": {
+   "est": 0.11188778923570258,
+   "low": 0.010363760370976794,
+   "high": 0.21197562111970336,
+   "se": 0.051531898872565346,
+   "p": 0.029913520253774244,
+   "side": "two",
+   "margin": 0.0,
+   "holds": true
+  },
+  "z minus best path, products": {
+   "est": 0.058827600525987955,
+   "low": -0.06621940003915794,
+   "high": 0.18338212797720527,
+   "se": 0.0629967981299349,
+   "p": 0.35039732021528075,
+   "side": "two",
+   "margin": 0.0,
+   "holds": false
+  },
+  "z minus v, products": {
+   "est": -0.05306018870971463,
+   "low": -0.17362611877428055,
+   "high": 0.0676066348394234,
+   "se": 0.061326261267980825,
+   "p": 0.38692269482052205,
+   "side": "two",
+   "margin": 0.0,
+   "holds": false
+  },
+  "v minus lookahead, products": {
+   "est": 0.38987703878007707,
+   "low": 0.27121699237365504,
+   "high": 0.5068362319413544,
+   "se": 0.060250879241195876,
+   "p": 9.742491579698168e-11,
+   "side": "two",
+   "margin": 0.0,
+   "holds": true
+  },
+  "best path minus lookahead, products": {
+   "est": 0.2779892495443745,
+   "low": 0.21611063249875656,
+   "high": 0.342181023787963,
+   "se": 0.03273702859246891,
+   "p": 2.0383837132772908e-17,
+   "side": "two",
+   "margin": 0.0,
+   "holds": true
+  },
+  "product with v minus model": {
+   "est": 0.22492906083465983,
+   "low": 0.09078865499572257,
+   "high": 0.3641241697474508,
+   "se": 0.06931822744047873,
+   "p": 0.0011750172897452365,
+   "side": "two",
+   "margin": 0.0,
+   "holds": true
+  },
+  "product with three moves minus model": {
+   "est": 0.26414746118531846,
+   "low": 0.13751079478634104,
+   "high": 0.3925690579542806,
+   "se": 0.06582071921015517,
+   "p": 5.9917509672834985e-05,
+   "side": "two",
+   "margin": 0.0,
+   "holds": true
+  },
+  "product with two moves minus model": {
+   "est": 0.11419475396221192,
+   "low": -0.03461505679757431,
+   "high": 0.26195533869849225,
+   "se": 0.07573351892737973,
+   "p": 0.13159303196594063,
+   "side": "two",
+   "margin": 0.0,
+   "holds": false
+  },
+  "product with z minus model": {
+   "est": 0.1718688721249452,
+   "low": 0.05906922539537,
+   "high": 0.28955135833725376,
+   "se": 0.058091777106984516,
+   "p": 0.0030906514994302843,
+   "side": "two",
+   "margin": 0.0,
+   "holds": true
+  }
+ }
+}

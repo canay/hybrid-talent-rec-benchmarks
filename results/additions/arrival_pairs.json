@@ -1,0 +1,16 @@
+{
+ "jobhop": {
+  "pairs of a step and another goal": 9039042,
+  "with an arrival": 495323,
+  "percent": 5.4798174408305655,
+  "test instances": 179520,
+  "percent of test instances whose pair has an arrival": 78.4057486631016
+ },
+ "karrierewege": {
+  "pairs of a step and another goal": 9153650,
+  "with an arrival": 82721,
+  "percent": 0.9036941547907119,
+  "test instances": 86694,
+  "percent of test instances whose pair has an arrival": 93.43783883544421
+ }
+}

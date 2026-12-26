@@ -1,0 +1,66 @@
+{
+ "caption": "Five recommended steps for one test career and its goal.",
+ "note": "The person had been chief data officer, market research analyst and diplomat and was now commercial sales representative. The goal programme manager was reached nine records after the step. The step taken has rank 2. The column same move counts training moves out of commercial sales representative into the step, among 3,688 in all. The two columns after the chance of the goal count moves into the step by persons who had not held the goal before.",
+ "rows": [
+  {
+   "rank": 1,
+   "label": "chief data officer",
+   "p": "3.72\\%",
+   "same": "0",
+   "z": "0.97\\%",
+   "moves": "99",
+   "arrivals": "0",
+   "skills": "0 of 23",
+   "closeness": "0.684"
+  },
+  {
+   "rank": 2,
+   "label": "sales account manager (step taken)",
+   "p": "6.81\\%",
+   "same": "246",
+   "z": "0.36\\%",
+   "moves": "5,318",
+   "arrivals": "22",
+   "skills": "0 of 23",
+   "closeness": "0.679"
+  },
+  {
+   "rank": 3,
+   "label": "project manager",
+   "p": "0.84\\%",
+   "same": "14",
+   "z": "1.46\\%",
+   "moves": "2,206",
+   "arrivals": "36",
+   "skills": "17 of 23",
+   "closeness": "0.671"
+  },
+  {
+   "rank": 4,
+   "label": "market research analyst",
+   "p": "3.72\\%",
+   "same": "4",
+   "z": "0.36\\%",
+   "moves": "618",
+   "arrivals": "2",
+   "skills": "0 of 23",
+   "closeness": "0.660"
+  },
+  {
+   "rank": 5,
+   "label": "diplomat",
+   "p": "3.72\\%",
+   "same": "0",
+   "z": "0.25\\%",
+   "moves": "123",
+   "arrivals": "0",
+   "skills": "0 of 23",
+   "closeness": "0.651"
+  }
+ ],
+ "drawn from": 23309,
+ "rank of the step": 2,
+ "blind rank": 1,
+ "goal": "programme manager",
+ "step": "sales account manager"
+}

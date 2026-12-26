@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the paper when you use this code or its results. Until the article has appeared, cite the preprint arXiv:2605.24155."
+title: "Goal-directed career recommendation with learned arrival values: code, settings and results"
+type: software
+authors:
+  - family-names: Canay
+    given-names: Özkan
+    affiliation: "Sakarya University"
+    orcid: "https://orcid.org/0000-0001-7539-6001"
+repository-code: "https://github.com/canay/hybrid-talent-rec-benchmarks"
+license: MIT
+keywords:
+  - career recommendation
+  - goal-directed recommendation
+  - offline reinforcement learning
+  - collaborative filtering
+  - TOPSIS
+identifiers:
+  - type: doi
+    value: "10.48550/arXiv.2605.24155"
+    description: "Preprint of the paper"

@@ -1,0 +1,630 @@
+{
+ "jobhop": {
+  "stepping stones": [
+   {
+    "goal": "sales account manager",
+    "code": "1420.3",
+    "test instances above the level": 467,
+    "mean value over all moves, percent": 1.2280225925671173,
+    "steps that meet the rule": 100,
+    "steps": [
+     {
+      "step": "ICT account manager",
+      "value, percent": 20.9548681974411,
+      "times the mean": 17.063910977106733,
+      "arrivals": 101,
+      "moves": 466,
+      "all moves into the step": 649,
+      "direct moves to the goal": 89
+     },
+     {
+      "step": "technical sales representative in machinery and industrial equipment",
+      "value, percent": 14.744603633880615,
+      "times the mean": 12.006785317408363,
+      "arrivals": 61,
+      "moves": 368,
+      "all moves into the step": 414,
+      "direct moves to the goal": 29
+     },
+     {
+      "step": "sales manager",
+      "value, percent": 14.616793394088745,
+      "times the mean": 11.902707232391466,
+      "arrivals": 134,
+      "moves": 903,
+      "all moves into the step": 1229,
+      "direct moves to the goal": 114
+     },
+     {
+      "step": "technical sales representative in office machinery and equipment",
+      "value, percent": 13.239426910877228,
+      "times the mean": 10.78109392368824,
+      "arrivals": 34,
+      "moves": 222,
+      "all moves into the step": 262,
+      "direct moves to the goal": 24
+     },
+     {
+      "step": "trade regional manager",
+      "value, percent": 13.010631501674652,
+      "times the mean": 10.59478187162388,
+      "arrivals": 92,
+      "moves": 679,
+      "all moves into the step": 817,
+      "direct moves to the goal": 58
+     }
+    ]
+   },
+   {
+    "goal": "secondary school teacher",
+    "code": "2330.1",
+    "test instances above the level": 782,
+    "mean value over all moves, percent": 1.4589171478899594,
+    "steps that meet the rule": 114,
+    "steps": [
+     {
+      "step": "primary school teacher",
+      "value, percent": 18.39810162782669,
+      "times the mean": 12.610792637838259,
+      "arrivals": 488,
+      "moves": 2645,
+      "all moves into the step": 3522,
+      "direct moves to the goal": 494
+     },
+     {
+      "step": "special educational needs teacher secondary school",
+      "value, percent": 15.50481915473938,
+      "times the mean": 10.627621436326313,
+      "arrivals": 37,
+      "moves": 209,
+      "all moves into the step": 267,
+      "direct moves to the goal": 30
+     },
+     {
+      "step": "drama teacher secondary school",
+      "value, percent": 15.214890241622925,
+      "times the mean": 10.428892595873803,
+      "arrivals": 81,
+      "moves": 507,
+      "all moves into the step": 589,
+      "direct moves to the goal": 49
+     },
+     {
+      "step": "art teacher secondary school",
+      "value, percent": 14.375342428684235,
+      "times the mean": 9.853433040714737,
+      "arrivals": 76,
+      "moves": 504,
+      "all moves into the step": 580,
+      "direct moves to the goal": 50
+     },
+     {
+      "step": "history teacher secondary school",
+      "value, percent": 13.41456025838852,
+      "times the mean": 9.194874621763187,
+      "arrivals": 94,
+      "moves": 680,
+      "all moves into the step": 819,
+      "direct moves to the goal": 63
+     }
+    ]
+   },
+   {
+    "goal": "administrative assistant",
+    "code": "3343.1",
+    "test instances above the level": 3193,
+    "mean value over all moves, percent": 6.324399486896961,
+    "steps that meet the rule": 343,
+    "steps": [
+     {
+      "step": "secretary of state",
+      "value, percent": 21.80018424987793,
+      "times the mean": 3.446996714082351,
+      "arrivals": 142,
+      "moves": 647,
+      "all moves into the step": 921,
+      "direct moves to the goal": 151
+     },
+     {
+      "step": "legal administrative assistant",
+      "value, percent": 20.861701667308807,
+      "times the mean": 3.298605932552264,
+      "arrivals": 120,
+      "moves": 573,
+      "all moves into the step": 866,
+      "direct moves to the goal": 141
+     },
+     {
+      "step": "secretary",
+      "value, percent": 20.842111110687256,
+      "times the mean": 3.2955083172510578,
+      "arrivals": 978,
+      "moves": 4693,
+      "all moves into the step": 6945,
+      "direct moves to the goal": 1091
+     },
+     {
+      "step": "receptionist",
+      "value, percent": 19.763582944869995,
+      "times the mean": 3.124973839147361,
+      "arrivals": 655,
+      "moves": 3311,
+      "all moves into the step": 4650,
+      "direct moves to the goal": 725
+     },
+     {
+      "step": "insurance clerk",
+      "value, percent": 18.36407035589218,
+      "times the mean": 2.9036860169790497,
+      "arrivals": 94,
+      "moves": 501,
+      "all moves into the step": 779,
+      "direct moves to the goal": 118
+     }
+    ]
+   },
+   {
+    "goal": "shop assistant",
+    "code": "5223.6",
+    "test instances above the level": 579,
+    "mean value over all moves, percent": 3.880092539420294,
+    "steps that meet the rule": 233,
+    "steps": [
+     {
+      "step": "shoe and leather accessories specialised seller",
+      "value, percent": 13.021980226039886,
+      "times the mean": 3.356100426405149,
+      "arrivals": 113,
+      "moves": 845,
+      "all moves into the step": 995,
+      "direct moves to the goal": 80
+     },
+     {
+      "step": "meat and meat products specialised seller",
+      "value, percent": 13.013377785682678,
+      "times the mean": 3.353883355479698,
+      "arrivals": 84,
+      "moves": 628,
+      "all moves into the step": 778,
+      "direct moves to the goal": 79
+     },
+     {
+      "step": "toys and games specialised seller",
+      "value, percent": 11.42282709479332,
+      "times the mean": 2.943957387289518,
+      "arrivals": 29,
+      "moves": 229,
+      "all moves into the step": 279,
+      "direct moves to the goal": 21
+     },
+     {
+      "step": "textile specialised seller",
+      "value, percent": 11.261151731014252,
+      "times the mean": 2.9022894728940476,
+      "arrivals": 26,
+      "moves": 203,
+      "all moves into the step": 235,
+      "direct moves to the goal": 17
+     },
+     {
+      "step": "bakery specialised seller",
+      "value, percent": 10.569704324007034,
+      "times the mean": 2.724085628531479,
+      "arrivals": 202,
+      "moves": 1900,
+      "all moves into the step": 2284,
+      "direct moves to the goal": 172
+     }
+    ]
+   }
+  ],
+  "one career, two goals": {
+   "held": "commercial sales representative",
+   "earlier": [
+    "chief data officer",
+    "market research analyst",
+    "diplomat",
+    "commercial sales representative"
+   ],
+   "step taken": "sales account manager",
+   "lists": [
+    {
+     "list": "goal programme manager",
+     "steps": [
+      {
+       "step": "chief data officer",
+       "probability, percent": 3.7230461835861206,
+       "same move in training": 0,
+       "held before": true,
+       "value, percent": 0.9704615920782089,
+       "moves": 99,
+       "arrivals": 0,
+       "evidence weight": 0.06545718595393418,
+       "recursion, percent": 0.707494281232357,
+       "skills": "0 of 23",
+       "closeness": 0.6838557720184326
+      },
+      {
+       "step": "sales account manager",
+       "probability, percent": 6.810368597507477,
+       "same move in training": 246,
+       "held before": false,
+       "value, percent": 0.35875821486115456,
+       "moves": 5318,
+       "arrivals": 22,
+       "evidence weight": 0.5586624730271804,
+       "recursion, percent": 0.2380292396992445,
+       "skills": "0 of 23",
+       "closeness": 0.679405689239502
+      },
+      {
+       "step": "project manager",
+       "probability, percent": 0.8406556211411953,
+       "same move in training": 14,
+       "held before": false,
+       "value, percent": 1.463793683797121,
+       "moves": 2206,
+       "arrivals": 36,
+       "evidence weight": 0.6446566944601412,
+       "recursion, percent": 0.8223843760788441,
+       "skills": "17 of 23",
+       "closeness": 0.670660674571991
+      },
+      {
+       "step": "market research analyst",
+       "probability, percent": 3.7230461835861206,
+       "same move in training": 4,
+       "held before": true,
+       "value, percent": 0.3604917787015438,
+       "moves": 618,
+       "arrivals": 2,
+       "evidence weight": 0.1687424672042139,
+       "recursion, percent": 0.3284734906628728,
+       "skills": "0 of 23",
+       "closeness": 0.6596254110336304
+      },
+      {
+       "step": "diplomat",
+       "probability, percent": 3.7230461835861206,
+       "same move in training": 0,
+       "held before": true,
+       "value, percent": 0.2522827824577689,
+       "moves": 123,
+       "arrivals": 0,
+       "evidence weight": 0.026354313733444223,
+       "recursion, percent": 0.22006230428814888,
+       "skills": "0 of 23",
+       "closeness": 0.6506599187850952
+      }
+     ]
+    },
+    {
+     "list": "no goal",
+     "steps": [
+      {
+       "step": "sales account manager",
+       "probability, percent": 6.810368597507477,
+       "same move in training": 246,
+       "held before": false
+      },
+      {
+       "step": "market research analyst",
+       "probability, percent": 3.7230461835861206,
+       "same move in training": 4,
+       "held before": true
+      },
+      {
+       "step": "diplomat",
+       "probability, percent": 3.7230461835861206,
+       "same move in training": 0,
+       "held before": true
+      },
+      {
+       "step": "chief data officer",
+       "probability, percent": 3.7230461835861206,
+       "same move in training": 0,
+       "held before": true
+      },
+      {
+       "step": "administrative assistant",
+       "probability, percent": 2.9475776478648186,
+       "same move in training": 180,
+       "held before": false
+      }
+     ]
+    },
+    {
+     "list": "goal administrative assistant",
+     "steps": [
+      {
+       "step": "sales account manager",
+       "probability, percent": 6.810368597507477,
+       "same move in training": 246,
+       "held before": false,
+       "value, percent": 3.1840041279792786,
+       "moves": 4831,
+       "arrivals": 152,
+       "evidence weight": 0.977576076661074,
+       "recursion, percent": 9.024059027433395,
+       "skills": "1 of 19",
+       "closeness": 0.7362082600593567
+      },
+      {
+       "step": "sales support assistant",
+       "probability, percent": 2.3241952061653137,
+       "same move in training": 76,
+       "held before": false,
+       "value, percent": 13.481616973876953,
+       "moves": 4589,
+       "arrivals": 618,
+       "evidence weight": 0.9868674057482185,
+       "recursion, percent": 16.375336050987244,
+       "skills": "3 of 19",
+       "closeness": 0.7320173382759094
+      },
+      {
+       "step": "diplomat",
+       "probability, percent": 3.7230461835861206,
+       "same move in training": 0,
+       "held before": true,
+       "value, percent": 5.960147455334663,
+       "moves": 112,
+       "arrivals": 5,
+       "evidence weight": 0.5670644928989014,
+       "recursion, percent": 11.694757640361786,
+       "skills": "0 of 19",
+       "closeness": 0.7232824563980103
+      },
+      {
+       "step": "chief data officer",
+       "probability, percent": 3.7230461835861206,
+       "same move in training": 0,
+       "held before": true,
+       "value, percent": 5.539879202842712,
+       "moves": 76,
+       "arrivals": 6,
+       "evidence weight": 0.4017593554091927,
+       "recursion, percent": 8.836422860622406,
+       "skills": "0 of 19",
+       "closeness": 0.7218766212463379
+      },
+      {
+       "step": "market research analyst",
+       "probability, percent": 3.7230461835861206,
+       "same move in training": 4,
+       "held before": true,
+       "value, percent": 4.643607884645462,
+       "moves": 562,
+       "arrivals": 24,
+       "evidence weight": 0.8526265747981181,
+       "recursion, percent": 10.294455289840698,
+       "skills": "0 of 19",
+       "closeness": 0.7184090614318848
+      }
+     ]
+    }
+   ],
+   "second goal, careers that left the same occupation and reached it": 185
+  }
+ },
+ "karrierewege": {
+  "stepping stones": [
+   {
+    "goal": "sales account manager",
+    "code": "1420.3",
+    "test instances above the level": 223,
+    "mean value over all moves, percent": 0.38776404351144017,
+    "steps that meet the rule": 36,
+    "steps": [
+     {
+      "step": "destination manager",
+      "value, percent": 8.851175010204315,
+      "times the mean": 22.82618813764041,
+      "arrivals": 66,
+      "moves": 758,
+      "all moves into the step": 877,
+      "direct moves to the goal": 130
+     },
+     {
+      "step": "textile specialised seller",
+      "value, percent": 3.123187832534313,
+      "times the mean": 8.054351311823398,
+      "arrivals": 49,
+      "moves": 1445,
+      "all moves into the step": 1602,
+      "direct moves to the goal": 65
+     },
+     {
+      "step": "sales manager",
+      "value, percent": 2.893950790166855,
+      "times the mean": 7.463174676951384,
+      "arrivals": 62,
+      "moves": 2012,
+      "all moves into the step": 2073,
+      "direct moves to the goal": 68
+     },
+     {
+      "step": "commercial sales representative",
+      "value, percent": 2.4853449314832687,
+      "times the mean": 6.409425971982738,
+      "arrivals": 125,
+      "moves": 5030,
+      "all moves into the step": 5227,
+      "direct moves to the goal": 171
+     },
+     {
+      "step": "branch manager",
+      "value, percent": 2.42595411837101,
+      "times the mean": 6.256263722655959,
+      "arrivals": 24,
+      "moves": 879,
+      "all moves into the step": 904,
+      "direct moves to the goal": 19
+     }
+    ]
+   },
+   {
+    "goal": "technical sales representative",
+    "code": "2433.6",
+    "test instances above the level": 190,
+    "mean value over all moves, percent": 0.31053596954220375,
+    "steps that meet the rule": 26,
+    "steps": [
+     {
+      "step": "sales manager",
+      "value, percent": 9.755706042051315,
+      "times the mean": 31.415703811810616,
+      "arrivals": 160,
+      "moves": 1634,
+      "all moves into the step": 2073,
+      "direct moves to the goal": 384
+     },
+     {
+      "step": "membership manager",
+      "value, percent": 6.819449365139008,
+      "times the mean": 21.960255925238968,
+      "arrivals": 129,
+      "moves": 1891,
+      "all moves into the step": 2353,
+      "direct moves to the goal": 361
+     },
+     {
+      "step": "destination manager",
+      "value, percent": 4.780597239732742,
+      "times the mean": 15.394665058544948,
+      "arrivals": 37,
+      "moves": 768,
+      "all moves into the step": 877,
+      "direct moves to the goal": 51
+     },
+     {
+      "step": "business analyst",
+      "value, percent": 4.767002165317535,
+      "times the mean": 15.350885671457362,
+      "arrivals": 66,
+      "moves": 1394,
+      "all moves into the step": 1621,
+      "direct moves to the goal": 197
+     },
+     {
+      "step": "sales engineer",
+      "value, percent": 4.071915149688721,
+      "times the mean": 13.112539444920317,
+      "arrivals": 21,
+      "moves": 513,
+      "all moves into the step": 616,
+      "direct moves to the goal": 44
+     }
+    ]
+   },
+   {
+    "goal": "chemistry technician",
+    "code": "3111.1",
+    "test instances above the level": 530,
+    "mean value over all moves, percent": 0.5062626710835787,
+    "steps that meet the rule": 33,
+    "steps": [
+     {
+      "step": "compression moulding machine operator",
+      "value, percent": 1.5027009882032871,
+      "times the mean": 2.9682239557322743,
+      "arrivals": 208,
+      "moves": 13778,
+      "all moves into the step": 14180,
+      "direct moves to the goal": 175
+     },
+     {
+      "step": "product quality controller",
+      "value, percent": 1.4923572540283203,
+      "times the mean": 2.947792399613733,
+      "arrivals": 53,
+      "moves": 3618,
+      "all moves into the step": 3733,
+      "direct moves to the goal": 75
+     },
+     {
+      "step": "metal sawing machine operator",
+      "value, percent": 1.0076417587697506,
+      "times the mean": 1.990353656952518,
+      "arrivals": 247,
+      "moves": 24481,
+      "all moves into the step": 25031,
+      "direct moves to the goal": 215
+     },
+     {
+      "step": "motor vehicle parts assembler",
+      "value, percent": 0.9608853608369827,
+      "times the mean": 1.8979976516545314,
+      "arrivals": 84,
+      "moves": 8595,
+      "all moves into the step": 8734,
+      "direct moves to the goal": 59
+     },
+     {
+      "step": "printed circuit board assembler",
+      "value, percent": 0.9197881445288658,
+      "times the mean": 1.8168199969399252,
+      "arrivals": 86,
+      "moves": 9280,
+      "all moves into the step": 9494,
+      "direct moves to the goal": 85
+     }
+    ]
+   },
+   {
+    "goal": "metal sawing machine operator",
+    "code": "7223.4.5",
+    "test instances above the level": 1193,
+    "mean value over all moves, percent": 2.5035494129374314,
+    "steps that meet the rule": 79,
+    "steps": [
+     {
+      "step": "compression moulding machine operator",
+      "value, percent": 10.36224216222763,
+      "times the mean": 4.13902042782912,
+      "arrivals": 1147,
+      "moves": 11067,
+      "all moves into the step": 14180,
+      "direct moves to the goal": 1646
+     },
+     {
+      "step": "cylinder filler",
+      "value, percent": 9.292474389076233,
+      "times the mean": 3.7117199848567437,
+      "arrivals": 53,
+      "moves": 541,
+      "all moves into the step": 601,
+      "direct moves to the goal": 33
+     },
+     {
+      "step": "solderer",
+      "value, percent": 9.135755896568298,
+      "times the mean": 3.649121463054829,
+      "arrivals": 50,
+      "moves": 464,
+      "all moves into the step": 555,
+      "direct moves to the goal": 43
+     },
+     {
+      "step": "foundry operative",
+      "value, percent": 9.020765125751495,
+      "times the mean": 3.6031903661000126,
+      "arrivals": 117,
+      "moves": 1299,
+      "all moves into the step": 1783,
+      "direct moves to the goal": 227
+     },
+     {
+      "step": "motor vehicle parts assembler",
+      "value, percent": 8.648910373449326,
+      "times the mean": 3.4546593443512266,
+      "arrivals": 613,
+      "moves": 7081,
+      "all moves into the step": 8734,
+      "direct moves to the goal": 922
+     }
+    ]
+   }
+  ]
+ }
+}
