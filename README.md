@@ -1,6 +1,6 @@
-# Goal-directed career recommendation with learned arrival values
+# Recommending stepping stones to a career goal
 
-Code, settings and results of the paper *Goal-Directed Career Recommendation with Learned Arrival Values in an Interpretable CF-RL-TOPSIS Model* by Özkan Canay (Sakarya University).
+Code, settings and results of the paper *Recommending Stepping Stones to a Career Goal: A CF-RL-TOPSIS Model with Learned Arrival Values* by Özkan Canay (Sakarya University).
 
 A person names the occupation to reach, and the model ranks the next career step. The CF branch estimates how probable a step is after the career so far, the RL branch learns the arrival value, the probability that the goal is reached after this step on any path, and TOPSIS joins both with the skills of the goal that the step brings. Every number is computed from counts of careers. The same table of arrival values directs any other recommender that states probabilities, without training it again.
 

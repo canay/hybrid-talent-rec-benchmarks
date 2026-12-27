@@ -76,7 +76,7 @@ def gain_by_part():
 def five_recommenders():
     rows = (("CF branch without history", "RULE"), ("CF branch", "COUNT"), ("STEP", "STEP"), ("SASRec", "SASREC"), ("Recurrent network", "GRU"))
     fig, axs = plt.subplots(2, 1, figsize=(W, 3.95))
-    fig.subplots_adjust(left=0.305, right=0.985, top=0.93, bottom=0.158, hspace=0.76)
+    fig.subplots_adjust(left=0.305, right=0.985, top=0.945, bottom=0.158, hspace=0.76)
     for ax, s, letter in zip(axs, SRC, ("(a)", "(b)")):
         q, t, ends = C["sources"][s], T[s], []
         for i, (label, b) in enumerate(rows):
@@ -157,8 +157,8 @@ def hits_against_arrivals():
 
 
 def price_of_skills():
-    fig, axs = plt.subplots(1, 2, figsize=(6.7, 2.6))
-    fig.subplots_adjust(left=0.085, right=0.99, top=0.97, bottom=0.25, wspace=0.32)
+    fig, axs = plt.subplots(1, 2, figsize=(170 / 25.4, 2.75))
+    fig.subplots_adjust(left=0.076, right=0.994, top=0.985, bottom=0.215, wspace=0.42)
     for ax, s, letter in zip(axs, SRC, ("(a)", "(b)")):
         q = C["sources"][s]
         v, k = q["validation"], q["validation_skills"]
