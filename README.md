@@ -27,7 +27,7 @@ A person names the occupation to reach, and the hybrid model ranks the next care
 | Settings that validation chose, price of the skills | `results/choose.json` | `src/goal_run.py` |
 | Table 7, goals stated in advance | `results/stated_goals/result.json`, settings of every fold beside it | `src/stated.py` |
 | Table 8, worked example | `results/additions/example.json` | `additions/make_example.py` |
-| Second look, Fig. 5, order placebo, evidence behind the steps, wider grids, training without a tenth | `results/additions/panel_look.json` | `additions/panel_look.py` with `panel_gpu.py`, `panel_back.py` and `panel_train.py` |
+| Second look, Fig. 5 (its stated goals from `results/stated_goals/result.json`), order placebo, evidence behind the steps, wider grids, training without a tenth | `results/additions/panel_look.json` | `additions/panel_look.py` with `panel_gpu.py`, `panel_back.py` and `panel_train.py` |
 | G11, count of the pair | `results/additions/pair.json` | `additions/pair_count.py` |
 | Best path, recursion and product | `results/additions/path_look.json` | `additions/path_look.py` |
 | One career with two goals | `results/additions/panel_steps.json` | `additions/panel_steps.py` |

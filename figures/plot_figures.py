@@ -2,7 +2,7 @@
 """The data figures of the paper, drawn from the files in results/.
 
 python plot_figures.py [folder of the results] [folder for the figures] [dpi]
-fig2 gain by distance and by frequency of the goal, fig3 five recommenders without and with a goal, fig4 differences between lists, fig5 hits against arrivals, figS1 price of the skills (Online Resource 1)
+fig2 gain by distance and by frequency of the goal, fig3 five recommenders without and with a goal, fig4 differences between lists, fig5 steps on one list only, and arrivals and hits by the weight of the goal, figS1 price of the skills (Online Resource 1)
 """
 import json
 import sys
@@ -128,31 +128,53 @@ def differences():
 
 
 def hits_against_arrivals():
+    """(a) Steps that only one of two lists held, how often the goal was reached after them. (b) Arrivals and hits against the list without a goal by the weight of the goal."""
+    stated = load("stated_goals/result.json")["1979"]["only on one list"]
     powers = (0.25, 0.5, 0.75, 1.0, 1.5, 2.0, 3.0)
-    fig, axs = plt.subplots(1, 2, figsize=(W, 2.8))
-    fig.subplots_adjust(left=0.085, right=0.99, top=0.835, bottom=0.232, wspace=0.3)
-    for ax, s, letter in zip(axs, SRC, ("(a)", "(b)")):
+    fig, (ax, bx) = plt.subplots(1, 2, figsize=(W, 2.65), gridspec_kw={"width_ratios": [1.06, 1]})
+    fig.subplots_adjust(left=0.182, right=0.985, top=0.862, bottom=0.236, wspace=0.66)
+    rows = []
+    for s in SRC:
+        o = Y[s]["balance"]["only on one list"]
+        o = o[next(k for k in o if k.startswith("t:cs:") and k.endswith("| p"))]
+        rows.append((NAME[s], COL[s], MARK[s], o["second"], o["first"], o["first minus second"]))
+    rows.append(("Stated goals", GREEN, "^", stated["CF"], stated["PAPER"], stated["difference"]))
+    box = dict(fc="white", ec="none", pad=0.6)
+    for y, (name, c, m, a, b, d) in enumerate(reversed(rows)):
+        ax.plot([a, b], [y, y], color=c, lw=1.3, zorder=2)
+        ax.plot(a, y, m, mfc="white", mec=c, ms=5.2, mew=1.1, zorder=3)
+        ax.plot(b, y, m, color=c, ms=5.2, zorder=3)
+        ax.annotate(f"+{d['est']:.2f} [{d['low']:.2f}, {d['high']:.2f}]", ((a + b) / 2 if y == 0 else b, y), xytext=(0, 6) if y == 0 else (7, 0), textcoords="offset points",
+                    ha="center" if y == 0 else "left", va="bottom" if y == 0 else "center", zorder=1.5, bbox=box, **SAY)
+    ax.set_yticks(range(3))
+    ax.set_yticklabels([r[0] for r in reversed(rows)])
+    ax.set_ylim(-0.55, 2.5)
+    ax.set_xlim(0, 10.6)
+    ax.set_xticks([0, 2, 4, 6, 8, 10])
+    below(ax, "Goal reached later, percent", "(a)")
+    for s in SRC:
         L = Y[s]["balance"]["all goals"]["lists"]
-        w3 = C["sources"][s]["method"].split(":")[4]
-        at = lambda n: (L[n]["listed"], L[n]["reached"])
-        lines = (([f"x:cs:{p}" for p in powers], COL[s], "o", "-", 1.1), ([f"t:cs:{1 / (1 + p):.6f}:{w3}:S" for p in powers], GREEN, "^", "-", 0.9), ([f"x:p1:{p}" for p in powers], "#8A9AA5", None, (0, (4, 2)), 0.9))
-        for names, c, m, ls, lw in lines:
-            pts = [at("p")] + [at(n) for n in names]
-            ax.plot([p[0] for p in pts], [p[1] for p in pts], color=c, ls=ls, lw=lw, marker=m, ms=3.2, zorder=3 if m else 2)
-        ax.plot(*at("p"), "D", color=INK, ms=4.2, zorder=4)
-        ax.plot(*at("x:cs:0.75"), "o", mfc="none", mec=COL[s], ms=8, mew=1.0, zorder=4)
-        for p in (0.75, 2.0, 3.0):
-            ax.annotate(f"{L[f'x:cs:{p}']['ratio to no goal']:.1f} times", at(f"x:cs:{p}"), xytext=(4, 4), textcoords="offset points", **SAY)
-        ax.set_xlim(0, at("p")[0] * (1.24 if s == SRC[0] else 1.3))
-        ax.set_ylim(0, max(at(n)[1] for names, *_ in lines for n in names) * 1.08)
-        ax.xaxis.set_major_locator(plt.MultipleLocator(5 if s == SRC[0] else 10))
-        below(ax, "Taken steps on the list, percent", letter)
-        if s == SRC[0]:
-            ax.set_ylabel("Goal reached later, percent", labelpad=2, **SAY)
-        ax.grid(color=GRID, lw=0.5)
-        clean(ax)
-    k = [Line2D([], [], color=INK, marker="D", ls="", ms=4.2), Line2D([], [], color=INK, marker="o", lw=1.1, ms=3.2), Line2D([], [], color=GREEN, marker="^", lw=0.9, ms=3.2), Line2D([], [], color="#8A9AA5", ls=(0, (4, 2)), lw=0.9)]
-    fig.legend(k, ["No goal", "Product with the value", "Model with skills", "Product with lookahead"], frameon=False, fontsize=Z, loc="upper center", bbox_to_anchor=(0.53, 1.01), ncol=2, columnspacing=2.2, handletextpad=0.5, labelspacing=0.2)
+        for key, ls in (("reached", "-"), ("listed", (0, (3, 1.6)))):
+            bx.plot([0, *powers], [1] + [L[f"x:cs:{p}"][key] / L["p"][key] for p in powers], color=COL[s], ls=ls, marker=MARK[s], ms=3.2, lw=1.1, zorder=3)
+    bx.axhline(1, color=INK, lw=0.6, zorder=1)
+    bx.axvline(0.75, color="#8A9AA5", lw=0.8, ls=(0, (1, 1.5)), zorder=1)
+    bx.annotate("chosen", (0.75, 2.93), xytext=(3, 0), textcoords="offset points", va="top", **SAY)
+    bx.annotate("goal\nreached", (0.86, 2.2), ha="left", va="center", linespacing=1.05, zorder=1.5, bbox=box, **SAY)
+    bx.annotate("steps\nlisted", (0.86, 0.3), ha="left", va="center", linespacing=1.05, zorder=1.5, bbox=box, **SAY)
+    bx.set_xlim(-0.08, 3.12)
+    bx.set_ylim(0, 3)
+    bx.set_xticks([0, 1, 2, 3])
+    bx.set_yticks([0, 1, 2, 3])
+    bx.set_ylabel("Times the list without a goal", labelpad=3, **SAY)
+    below(bx, "Power \u03b3 of the value", "(b)")
+    for q in (ax, bx):
+        q.grid(color=GRID, lw=0.5)
+        clean(q)
+    ax.grid(axis="y", visible=False)
+    k = [Line2D([], [], color=INK, marker="o", ls="", mfc="white", mew=1.1, ms=5.2), Line2D([], [], color=INK, marker="o", ls="", ms=5.2)]
+    ax.legend(k, ["Only on the list without a goal", "Only on the list with the goal"], frameon=False, fontsize=Z, loc="lower left", bbox_to_anchor=(-0.04, 0.985), labelspacing=0.2, handletextpad=0.2, borderaxespad=0.1)
+    k = [Line2D([], [], color=COL[s], marker=MARK[s], ls="-", lw=1.1, ms=3.6) for s in SRC]
+    bx.legend(k, [NAME[s] for s in SRC], frameon=False, fontsize=Z, loc="lower left", bbox_to_anchor=(0.0, 0.985), labelspacing=0.2, handletextpad=0.5, borderaxespad=0.1)
     save(fig, "fig5_hits_against_arrivals")
 
 
