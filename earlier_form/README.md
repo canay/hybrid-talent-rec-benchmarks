@@ -6,9 +6,9 @@ All commands below start in this folder.
 
 ## Contents
 
-- `data/prepared/`: frozen benchmark files for `jobhop_ict_benchmark_v1` and `karrierewege_ict_benchmark_v1`
+- `data/prepared/`: benchmark files of `jobhop_ict_benchmark_v1`. Those of `karrierewege_ict_benchmark_v1` are made on your computer from the source (`../data/KARRIEREWEGE.md`)
 - `data/raw/`: retrieval notes for the original public source files
-- `src/`: benchmark preparation and core training/evaluation code
+- `src/`: preparation of the JobHop files and core training/evaluation code
 - `scripts/`: focused analysis utilities for figure generation and robustness checks
 - `output/`: result files of these versions regenerated from the frozen benchmarks
 
@@ -19,6 +19,12 @@ pip install -r requirements.txt
 ```
 
 ## Quick reproduction
+
+Make the Karrierewege files first. The program fetches the source, applies the selection of the study and checks the result.
+
+```bash
+python ../data/get_karrierewege.py download subset
+```
 
 Run the two main evaluations:
 
@@ -51,9 +57,4 @@ python scripts/generate_result_figures.py
 
 ## Raw public data
 
-The original public source files are not mirrored here. The exact pinned URLs used during benchmark freezing are stored in:
-
-- `data/prepared/jobhop_ict_benchmark_v1/metadata.json`
-- `data/prepared/karrierewege_ict_benchmark_v1/metadata.json`
-
-See `data/raw/README.md` for retrieval notes and `DATA_CARD.md` in each folder of `data/prepared/` for source, version, filtering and license.
+The original public source files are not mirrored here. `data/raw/README.md` holds retrieval notes. Source, version and selection are described in `data/prepared/jobhop_ict_benchmark_v1/DATA_CARD.md` for JobHop, also its license, and in `../data/KARRIEREWEGE.md` for Karrierewege.

@@ -27,7 +27,7 @@ FREEZE = Path(os.environ.get("GOAL_FREEZE", "PLAN_FROZEN"))
 # settings of the counted rule, chosen earlier on the same clean validation careers
 RULE = json.loads((Path(__file__).resolve().parent / "rule_settings.json").read_text(encoding="utf-8"))
 KAPPA = (3, 10, 30)  # strength of the shrinkage of the evidence table, chosen on validation
-# word lists of the earlier form of the model, one set for each source (earlier_form/src/prepare_karrierewege_benchmark.py and prepare_jobhop_benchmark.py)
+# word lists of the earlier form of the model, one set for each source (data/get_karrierewege.py and earlier_form/src/prepare_jobhop_benchmark.py)
 DIGITAL = ("software", "program", "coding", "developer", "web", "database", "data", "cloud", "devops", "security", "cyber", "network", "system", "ict", "digital", "ai", "machine learning", "analytics", "robot",
            "automation", "embedded", "iot", "blockchain")
 INNOVATION = ("ai", "artificial intelligence", "machine learning", "cloud", "devops", "cyber", "security", "robot", "automation", "embedded", "iot", "blockchain", "data")
@@ -324,7 +324,10 @@ def fit(source):
 
 def submitted_persons(source):
     """Identifiers of the careers that the earlier form was developed on. Only a mark for each person leaves this program."""
-    with open(Path(__file__).resolve().parents[1] / f"earlier_form/data/prepared/{source}_ict_benchmark_v1/interactions.csv", encoding="utf-8") as h:
+    f = Path(__file__).resolve().parents[1] / f"earlier_form/data/prepared/{source}_ict_benchmark_v1/interactions.csv"
+    if not f.exists():
+        raise SystemExit(f"STOP, {f} is missing, for Karrierewege it is made by python data/get_karrierewege.py subset")
+    with open(f, encoding="utf-8") as h:
         return {r["user_id"].strip() for r in csv.DictReader(h)}
 
 

@@ -2,7 +2,7 @@ numpy==2.3.5
 numba==0.67.0
 pandas==2.3.3
 pyarrow==24.0.0
-torch==2.11.0
+torch==2.13.0
 matplotlib==3.11.1
 pytest==7.4.4
 sentence-transformers  # only for src/step_networks.py texts

@@ -2,14 +2,14 @@
 
 The careers are not part of this repository. They are public and are read from the folders below, which `HCF_DATA` names (default `data/`). `src/hcf_data.py` stops when a file is not the one of the study.
 
+`python data/get_karrierewege.py` fetches the files of Karrierewege from their source and makes the forms that the study reads. `KARRIEREWEGE.md` tells which fields are taken and how careers are selected.
+
 | Source | Version | Place |
 |---|---|---|
 | [JobHop v2](https://huggingface.co/datasets/aida-ugent/JobHop), CC BY 4.0 | revision `766921f12b66` | `jobhop_v2/JobHop_v2_train.parquet`, `_val`, `_test` |
-| [Karrierewege](https://huggingface.co/datasets/ElenaSenger/Karrierewege) | revision `e69e98a0f00f`, parquet conversion of Hugging Face | `karrierewege/raw/train_0000.parquet` to `train_0008`, `validation_0000`, `test_0000`, `test_0001` |
+| [Karrierewege](https://huggingface.co/datasets/ElenaSenger/Karrierewege) | revision `e69e98a0f00f`, parquet conversion of Hugging Face | `karrierewege/raw/train_0000.parquet` to `train_0008`, `validation_0000`, `test_0000`, `test_0001`, all by `python data/get_karrierewege.py download` |
 | [ESCO 1.1.2](https://esco.ec.europa.eu) | service of the European Commission | `esco_v1.1.2/`, included, pages with the skills by `python data/get_esco.py` |
 | [National Longitudinal Survey of Youth 1979](https://www.nlsinfo.org/accessing-data-cohorts) | public file 1979 to 2022, all variables | `nlsy79/nlsy79_all_1979-2022.zip`, columns by `python src/nlsy_columns.py` |
-
-The parquet conversion of Karrierewege is found at `https://huggingface.co/api/datasets/ElenaSenger/Karrierewege/parquet/default/<split>/<number>.parquet`.
 
 ## Files of ESCO
 

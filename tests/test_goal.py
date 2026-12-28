@@ -556,7 +556,7 @@ def test_submitted_model_against_its_own_code(world):
 
 
 def script(name):
-    spec = importlib.util.spec_from_file_location(name, ROOT / f"earlier_form/src/{name}.py")
+    spec = importlib.util.spec_from_file_location(Path(name).stem, ROOT / name)
     m = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(m)
     return m
@@ -567,7 +567,7 @@ def test_word_proxies_against_the_submitted_scripts():
     texts = ["Data analysts import, inspect and clean collections of data with software for the cloud.", "Bakers make bread. They work with ovens from early in the morning.", "", "Chief ICT security officers protect company networks and mobile systems."]
     labels = ["data analyst", "baker", "lead architect", "chief ICT security officer"]
     skills_ = [["use databases", "statistics", "cloud technologies"], ["bake goods"], [], ["cyber security", "lead a team", "robotics"]]
-    j, k = script("prepare_jobhop_benchmark"), script("prepare_karrierewege_benchmark")
+    j, k = script("earlier_form/src/prepare_jobhop_benchmark.py"), script("data/get_karrierewege.py")
     a, b = P.word_proxies("jobhop", labels, skills_, texts), P.word_proxies("karrierewege", labels, skills_, texts)
     for i, (lab, s, d) in enumerate(zip(labels, skills_, texts)):
         assert np.allclose(a[i], [j.proxy_skill_count(d), j.digital_skill_density(lab, d), j.innovation_score(lab, d), j.role_level_score(lab)]), lab

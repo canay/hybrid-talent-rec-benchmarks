@@ -15,7 +15,8 @@ A person names the occupation to reach, and the hybrid model ranks the next care
 | `jobs/` | shell scripts that run the stages in their order |
 | `results/` | every number of the paper, totals only |
 | `figures/` | the data figures and the program that draws them |
-| `data/` | where the public files come from, their versions and SHA-256 values, and the occupations of ESCO |
+| `plans/` | what was to be tested on the two collections and on the survey, written before the results |
+| `data/` | where the public files come from, their versions and SHA-256 values, the program that takes Karrierewege from its source and selects the careers (`KARRIEREWEGE.md`), and the occupations of ESCO |
 | `earlier_form/` | the earlier form of the model without a goal, reported in versions 1 and 2 of the preprint [arXiv:2605.24155](https://arxiv.org/abs/2605.24155) |
 | `third_party/` | the model file of STEP, unchanged |
 
@@ -34,7 +35,7 @@ A person names the occupation to reach, and the hybrid model ranks the next care
 | Records left out | `results/additions/exclusions.json` | `additions/exclusions.py` |
 | Values computed again | `results/second.json` | `checks/goal_second.py` |
 
-Names in the code: `COUNT` is the CF branch and `RULE` the same branch without its history term, `cs` is the arrival value, `cu` the recursion alone, `p1` the one-step lookahead, `path` the best single path (G2) and `mc` the corrected frequency (G9). `t:` marks a TOPSIS list, `x:` a plain product and `p:` a list without a goal. The planned comparisons C1 to C9 of the paper are S1 to S9 in the files. The earlier form of the model is called `submitted`, and a person in the code is one career in the files.
+Names in the code: `COUNT` is the CF branch and `RULE` a simpler return model whose rows hold all moves without the history term, `cs` is the arrival value, `cu` the recursion alone, `p1` the one-step lookahead, `path` the best single path (G2) and `mc` the corrected frequency (G9). `t:` marks a TOPSIS list, `x:` a plain product and `p:` a list without a goal. The planned comparisons C1 to C9 of the paper are S1 to S9 in the files. The earlier form of the model is called `submitted`, and a person in the code is one career in the files.
 
 ## Installation
 
@@ -43,7 +44,9 @@ python -m venv .venv && source .venv/bin/activate    # on Windows .venv\Scripts\
 pip install -r requirements.txt
 ```
 
-The study ran with Python 3.12. The counted model needs no graphics card. The networks were trained with PyTorch 2.13 on one card with 8 GB, and all stages of `run_stages.sh` together took about five hours.
+The study ran in two places. Careers, counts, tables, figures and the survey were computed on Windows with Python 3.12 and the versions of `requirements.txt`. The networks and all lists of the two collections were computed on Linux with Python 3.12.3, NumPy 1.26.4 and PyTorch 2.13.0 for CUDA 13.0 on one card with 8 GB, where all stages of `run_stages.sh` together took about five hours. The counted model needs no graphics card.
+
+The tests pass on Windows with the versions of `requirements.txt` and PyTorch 2.11.0 without a card. The whole study was not repeated in one single environment.
 
 ## A quick look without the data
 
@@ -55,20 +58,21 @@ python figures/plot_figures.py            # the data figures from the files in r
 
 ## Reproduction
 
-Put the public files into `data/` as `data/README.md` describes. All commands start in the folder of the repository.
+`data/get_karrierewege.py` fetches Karrierewege. Put the other public files into `data/` as `data/README.md` describes. All commands start in the folder of the repository.
 
 ```bash
 export HCF_DATA=$PWD/data GOAL_DATA=$PWD/data/goal GOAL_OUT=$PWD/out GOAL_FREEZE=$PWD/out/PLAN_FROZEN
 
-# careers of both collections, twins, candidates
-python src/hcf_data.py jobhop && python src/hcf_data.py karrierewege
+# careers of both collections, twins, candidates. The first command also fetches Karrierewege and selects the careers of the earlier form
+python data/get_karrierewege.py
+python src/hcf_data.py jobhop && python data/get_esco.py
 # counts of the training careers and arrays of the validation careers
 python src/goal_prep.py fit jobhop && python src/goal_prep.py fit karrierewege
 # text tables and networks of the STEP comparator
 for s in jobhop karrierewege; do python src/step_networks.py texts $s; for x in 42 43 44 45 46; do python src/step_networks.py train $s $x; done; done
 
 # nothing starts without a written plan. protocol.md states what will be tested, LOCK holds its SHA-256
-sha256sum protocol.md | cut -d' ' -f1 > LOCK
+cp plans/two_collections.md protocol.md && sha256sum protocol.md | cut -d' ' -f1 > LOCK
 bash jobs/run_stages.sh $PWD 3 tune over seeds look choose
 python src/goal_run.py freeze protocol.md          # programs, arrays, choices and networks are fixed by their hashes
 python src/goal_prep.py test jobhop && python src/goal_prep.py test karrierewege
@@ -83,13 +87,13 @@ python src/nlsy_columns.py && bash jobs/run_survey.sh $PWD
 
 `goal_prep.py test` opens the test careers only when the marker of the frozen plan exists. Trained networks (1.2 GB) and the rank files of single test careers are not part of this repository.
 
-The programs are those that computed the results. For this release comments, names of folders and default paths were edited, and `step_networks.py`, `nlsy_columns.py`, `get_esco.py`, `plot_figures.py` and two shell scripts were put together from the steps of the study.
+The programs are those that computed the results. For this release comments, names of folders and default paths were edited, and `step_networks.py`, `nlsy_columns.py`, `get_esco.py`, `get_karrierewege.py`, `plot_figures.py` and two shell scripts were put together from the steps of the study. `get_karrierewege.py` was run on the files of the source, and its careers are those of the study.
 
 ## License and sources
 
 - The code is under the MIT License (`LICENSE`). The results in `results/` and `figures/` may be used in the same way with a reference to the paper.
 - JobHop and JobHop v2 are published by the AI and Data Analytics Group of Ghent University under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). `earlier_form/data/prepared/jobhop_ict_benchmark_v1/` holds careers that were filtered from JobHop and split again, under the same license.
-- `earlier_form/data/prepared/karrierewege_ict_benchmark_v1/` is derived from Karrierewege (Senger et al., 2025, [paper](https://aclanthology.org/2025.coling-industry.46/), [data](https://huggingface.co/datasets/ElenaSenger/Karrierewege)). The MIT License of this repository does not cover these files, and they will be removed at the request of the rights holders.
+- Karrierewege (Senger et al., 2025, [paper](https://aclanthology.org/2025.coling-industry.46/), [data](https://huggingface.co/datasets/ElenaSenger/Karrierewege)) is not part of this repository. `data/get_karrierewege.py` takes it from its source and makes the forms used here, `data/KARRIEREWEGE.md` describes fields and selection.
 - This service uses the ESCO classification of the European Commission. The files in `data/esco_v1.1.2/` are an adapted selection of fields of ESCO 1.1.2, with 19 occupations of version 1.2.0 that occur in Karrierewege.
 - `third_party/step_158e2e81/` holds one file of [STEP](https://arxiv.org/abs/2607.11722) under its own MIT License (copyright Ghent University Artificial Intelligence & Data Analytics Group).
 - The National Longitudinal Survey of Youth 1979 is provided by the U.S. Bureau of Labor Statistics. No record of it is part of this repository.

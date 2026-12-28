@@ -8,7 +8,11 @@ P=$2; shift 2
 export GOAL_DATA="${GOAL_DATA:-$PWD/data/goal}" GOAL_OUT="${GOAL_OUT:-$PWD/out}" OMP_NUM_THREADS=2 PYTHONDONTWRITEBYTECODE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 mkdir -p logs "$GOAL_OUT"
 # nothing starts without a written plan. protocol.md states what will be tested, LOCK holds its SHA-256
-if [ "${GOAL_SMALL:-1}" = 1 ]; then [ -f LOCK ] && [ "$(sha256sum protocol.md | cut -d' ' -f1)" = "$(tr -d '[:space:]' < LOCK)" ] || { echo "STOP, protocol.md is not the locked text"; exit 5; }; fi
+if [ "${GOAL_SMALL:-1}" = 1 ]; then
+  [ -s protocol.md ] && [ -s LOCK ] || { echo "STOP, protocol.md or LOCK is missing or empty"; exit 5; }
+  now=$(sha256sum protocol.md | cut -d' ' -f1)
+  [ "${#now}" = 64 ] && [ "$now" = "$(tr -d '[:space:]' < LOCK)" ] || { echo "STOP, protocol.md is not the locked text"; exit 5; }
+fi
 LOCK="$GOAL_OUT/.supervisor"
 if [ -f "$LOCK" ] && kill -0 "$(cat "$LOCK")" 2>/dev/null; then echo "another supervisor works here ($(cat "$LOCK"))"; exit 2; fi
 echo $$ > "$LOCK"; trap 'rm -f "$LOCK"' EXIT
