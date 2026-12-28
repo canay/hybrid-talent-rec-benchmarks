@@ -74,7 +74,7 @@ def gain_by_part():
 
 
 def five_recommenders():
-    rows = (("CF branch without history", "RULE"), ("CF branch", "COUNT"), ("STEP", "STEP"), ("SASRec", "SASREC"), ("Recurrent network", "GRU"))
+    rows = (("Return model", "RULE"), ("CF branch", "COUNT"), ("STEP", "STEP"), ("SASRec", "SASREC"), ("Recurrent network", "GRU"))
     fig, axs = plt.subplots(2, 1, figsize=(W, 3.95))
     fig.subplots_adjust(left=0.305, right=0.985, top=0.945, bottom=0.158, hspace=0.76)
     for ax, s, letter in zip(axs, SRC, ("(a)", "(b)")):

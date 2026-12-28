@@ -35,7 +35,7 @@ A person names the occupation to reach, and the hybrid model ranks the next care
 | Records left out | `results/additions/exclusions.json` | `additions/exclusions.py` |
 | Values computed again | `results/second.json` | `checks/goal_second.py` |
 
-Names in the code: `COUNT` is the CF branch and `RULE` a simpler return model whose rows hold all moves without the history term, `cs` is the arrival value, `cu` the recursion alone, `p1` the one-step lookahead, `path` the best single path (G2) and `mc` the corrected frequency (G9). `t:` marks a TOPSIS list, `x:` a plain product and `p:` a list without a goal. The planned comparisons C1 to C9 of the paper are S1 to S9 in the files. The earlier form of the model is called `submitted`, and a person in the code is one career in the files.
+Names in the code: `COUNT` is the CF branch and `RULE` the return model, whose rows count all moves and which has no history term, `cs` is the arrival value, `cu` the recursion alone, `p1` the one-step lookahead, `path` the best single path (G2) and `mc` the corrected frequency (G9). `t:` marks a TOPSIS list, `x:` a plain product and `p:` a list without a goal. The planned comparisons C1 to C9 of the paper are S1 to S9 in the files. The earlier form of the model is called `submitted`, and a person in the code is one career in the files.
 
 ## Installation
 
