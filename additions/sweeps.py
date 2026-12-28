@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Number of sweeps after which the recursion settles, and the time that one table of arrival values takes on four processor cores. Added after the test, decides nothing.
+"""Number of sweeps after which the recursion settles, and the time that one table of arrival values takes with four processor threads. Added after the test, decides nothing.
 
 python sweeps.py <folder of the arrays> <choose.json> <out.json>
 """
