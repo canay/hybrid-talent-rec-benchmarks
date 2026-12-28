@@ -7,7 +7,7 @@ authors:
     given-names: Özkan
     affiliation: "Sakarya University"
     orcid: "https://orcid.org/0000-0001-7539-6001"
-repository-code: "https://github.com/canay/hybrid-talent-rec"
+repository-code: "https://github.com/canay/hybrid_career_recommendation"
 license: MIT
 keywords:
   - career recommendation
