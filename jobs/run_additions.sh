@@ -13,6 +13,7 @@ python additions/upward_look.py "$O" "$A" "$R/upward.json"
 python additions/list_change.py "$A" "$C" "$R/list_change.json"
 python additions/after_test.py "$O" "$A" "$R/after_test.json"
 python additions/path_look.py "$O" "$A" "$R/path_look.json"
+python additions/tie_cover.py "$A" "$C" "$R/tie_cover.json"
 python additions/arrival_pairs.py "$A" "$R/arrival_pairs.json"
 python additions/exclusions.py "$R/exclusions.json"
 for s in jobhop karrierewege; do python additions/panel_back.py "$A" $s; done

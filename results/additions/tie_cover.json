@@ -1,0 +1,50 @@
+{
+ "jobhop": {
+  "instances": 179520,
+  "weighted sum list": "t:COUNT:cs:0.741:0.08:1",
+  "CF branch": {
+   "rule of the hits": 18.0028,
+   "opposite rule": 17.9155,
+   "instances whose share differs between the rules, percent": 2.7289
+  },
+  "product": {
+   "rule of the hits": 29.3655,
+   "opposite rule": 29.3655,
+   "instances whose share differs between the rules, percent": 0.0
+  },
+  "model": {
+   "rule of the hits": 34.0776,
+   "opposite rule": 34.0776,
+   "instances whose share differs between the rules, percent": 0.0
+  },
+  "weighted sum": {
+   "rule of the hits": 32.8926,
+   "opposite rule": 32.8926,
+   "instances whose share differs between the rules, percent": 0.0
+  }
+ },
+ "karrierewege": {
+  "instances": 86694,
+  "weighted sum list": "t:COUNT:cs:0.667:0.08:1",
+  "CF branch": {
+   "rule of the hits": 14.0236,
+   "opposite rule": 14.0297,
+   "instances whose share differs between the rules, percent": 0.6748
+  },
+  "product": {
+   "rule of the hits": 20.3269,
+   "opposite rule": 20.3269,
+   "instances whose share differs between the rules, percent": 0.0
+  },
+  "model": {
+   "rule of the hits": 24.7121,
+   "opposite rule": 24.7121,
+   "instances whose share differs between the rules, percent": 0.0
+  },
+  "weighted sum": {
+   "rule of the hits": 25.6528,
+   "opposite rule": 25.6528,
+   "instances whose share differs between the rules, percent": 0.0
+  }
+ }
+}
