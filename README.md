@@ -34,6 +34,8 @@ A person names the occupation to reach, and the hybrid model ranks the next care
 | One career with two goals | `results/additions/panel_steps.json` | `additions/panel_steps.py` |
 | Records left out | `results/additions/exclusions.json` | `additions/exclusions.py` |
 | Share of skills under both rules for equal scores | `results/additions/tie_cover.json` | `additions/tie_cover.py` |
+| Sweeps of the recursion and time for one table of values | `results/additions/sweeps.json` | `additions/sweeps.py` |
+| Steps followed by the goal in proportion to the list without a goal, goals named and exchanged | `results/additions/relative_lift.json`, sums of every round in `results/stated_goals/rounds_1979.csv` and `rounds_1982.csv` | `additions/relative_lift.py` |
 | Values computed again | `results/second.json` | `checks/goal_second.py` |
 
 Names in the code: `COUNT` is the CF branch and `RULE` the return model, whose rows count all moves and which has no history term, `cs` is the arrival value, `cu` the recursion alone, `p1` the one-step lookahead, `path` the best single path (G2) and `mc` the corrected frequency (G9). `t:` marks a TOPSIS list, `x:` a plain product and `p:` a list without a goal. The planned comparisons C1 to C9 of the paper are S1 to S9 in the files. The earlier form of the model is called `submitted`, and a person in the code is one career in the files.

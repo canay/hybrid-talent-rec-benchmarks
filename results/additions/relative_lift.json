@@ -1,0 +1,70 @@
+{
+ "1979": {
+  "difference in points": {
+   "named": 0.849,
+   "exchanged, mean": 0.3506,
+   "exchanged, smallest": 0.1442,
+   "exchanged, largest": 0.5211,
+   "rounds that reach the named": 0,
+   "rounds": 200
+  },
+  "in proportion to the list without a goal, percent": {
+   "named": 10.7481,
+   "exchanged, mean": 9.8386,
+   "exchanged, smallest": 3.7697,
+   "exchanged, largest": 15.6527,
+   "rounds that reach the named": 66,
+   "rounds": 200
+  },
+  "followed over all steps, percent": {
+   "named": 7.8125,
+   "exchanged, mean": 3.6062,
+   "exchanged, smallest": 3.1264,
+   "exchanged, largest": 4.0557,
+   "rounds that reach the named": 0,
+   "rounds": 200
+  },
+  "reached over expected": {
+   "named": 2.3155,
+   "exchanged, mean": 1.207,
+   "exchanged, smallest": 1.0398,
+   "exchanged, largest": 1.3523,
+   "rounds that reach the named": 0,
+   "rounds": 200
+  }
+ },
+ "1982": {
+  "difference in points": {
+   "named": 0.5071,
+   "exchanged, mean": 0.3752,
+   "exchanged, smallest": 0.1685,
+   "exchanged, largest": 0.6164,
+   "rounds that reach the named": 18,
+   "rounds": 200
+  },
+  "in proportion to the list without a goal, percent": {
+   "named": 5.9066,
+   "exchanged, mean": 9.2419,
+   "exchanged, smallest": 3.8591,
+   "exchanged, largest": 15.1421,
+   "rounds that reach the named": 177,
+   "rounds": 200
+  },
+  "followed over all steps, percent": {
+   "named": 8.4518,
+   "exchanged, mean": 4.1253,
+   "exchanged, smallest": 3.5728,
+   "exchanged, largest": 4.7169,
+   "rounds that reach the named": 0,
+   "rounds": 200
+  },
+  "reached over expected": {
+   "named": 1.9109,
+   "exchanged, mean": 1.0463,
+   "exchanged, smallest": 0.9103,
+   "exchanged, largest": 1.1932,
+   "rounds that reach the named": 0,
+   "rounds": 200
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "threads": 4,
+ "torch": "2.11.0+cpu",
+ "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+ "jobhop": {
+  "occupations": 3007,
+  "sweeps": 53,
+  "seconds of the recursion": 49.7,
+  "seconds of the correction": 0.8,
+  "pairs": 9042049
+ },
+ "karrierewege": {
+  "occupations": 3026,
+  "sweeps": 28,
+  "seconds of the recursion": 25.1,
+  "seconds of the correction": 0.4,
+  "pairs": 9156676
+ }
+}
