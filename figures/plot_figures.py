@@ -106,10 +106,10 @@ def five_recommenders():
 def differences():
     rows = [("tests", "H1 method minus CF", "Model minus CF branch (H1)"), ("tests", "H2 method minus the same with one move", "Model minus lookahead (H2)"), ("tests", "H2 beside it, products", "Product minus lookahead"), ("tests", "S3 z minus best counted path", "Product minus best path (G2)"),
             ("tests", "S2 z minus counting without a process", "Product minus frequency (G9)"), ("tests", "S4 method minus product", "Model minus product"), ("tests", "S5b hits, TOPSIS minus weighted sum", "Model minus weighted sum"),
-            ("tests", "S7 network form minus network look one move ahead", "Network form minus lookahead"), ("tests", "S8a network form minus best of G5 and G6", "Network form minus best of G5, G6"), ("tests", "S8b network form minus best path of the network", "Network form minus G3"),
+            ("tests", "S7 network form minus network look one move ahead", "Network product minus lookahead"), ("tests", "S8a network form minus best of G5 and G6", "Network product minus best of G5, G6"), ("tests", "S8b network form minus best path of the network", "Network product minus G3"),
             ("estimates", "price, product minus best list with a network", "Product minus best network list"), ("estimates", "price, method minus best list with a network", "Model minus best network list")]
     fig, ax = plt.subplots(figsize=(W, 3.35))
-    fig.subplots_adjust(left=0.425, right=0.985, top=0.93, bottom=0.115)
+    fig.subplots_adjust(left=0.457, right=0.985, top=0.93, bottom=0.115)
     for i, (part, k, _) in enumerate(rows):
         for j, s in enumerate(SRC):
             t, y = T[s][part][k], len(rows) - 1 - i + (0.17 if j == 0 else -0.17)
